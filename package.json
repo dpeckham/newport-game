@@ -1,0 +1,13 @@
+{
+  "name": "tourist-season-newport-83",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node tools/package.cjs",
+    "test": "node tools/playtest.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0",
+    "sharp": "0.35.6"
+  }
+}

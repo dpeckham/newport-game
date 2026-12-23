@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08132c">
+<title>Tourist Season • Newport ’83</title>
+<link rel="icon" href="assets/icon.svg">
+<style>
+@font-face{font-family:Jersey;src:url(mockups/type/jersey-10-latin-400-normal.woff2)}
+@font-face{font-family:Press;src:url(mockups/type/press-start-2p-latin-400-normal.woff2)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#050b1e;color:#fff6dd;font:normal 19px/1 Jersey,monospace;display:grid;place-items:center;min-height:100dvh}
+main{--bottom:42px;width:min(100%,calc((100dvh - var(--bottom)) * 16 / 9));user-select:none;outline:none}
+main:fullscreen{display:flex;flex-direction:column;justify-content:center;align-items:center;background:#03081b;width:100%;height:100%}
+#screen{position:relative;width:min(100%,calc((100dvh - var(--bottom)) * 16 / 9));aspect-ratio:16/9}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated;outline:none;touch-action:none}
+#buttons{position:absolute;inset:0;pointer-events:none}
+#buttons button{position:absolute;background:none;border:none;pointer-events:auto;cursor:pointer;outline-offset:-3px;color:transparent;touch-action:manipulation}
+#buttons button:focus-visible{outline:3px dashed white}
+footer,aside{display:flex;align-items:center;justify-content:center;gap:14px}
+footer{height:42px;width:100%;padding:0 14px;background:#0c1732;color:#afbeda}
+footer span{flex:1;letter-spacing:.4px}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0;text-transform:uppercase}
+button:hover,button:focus-visible{color:#ffdb48}
+button:focus-visible{outline:2px solid #ffdb48}
+footer button{font-size:18px;height:100%;color:#fff7e7}
+aside{display:none}
+#loading{position:absolute;inset:0;display:grid;place-items:center;color:#fff7e7;font-size:3.5vw;pointer-events:none}
+#loading:empty{display:none}
+@media(pointer:coarse),(max-width:590px){
+ main{--bottom:37px}main.playing{--bottom:95px}
+ main.playing #pause{display:none}
+ main.playing aside{display:flex;gap:4px;height:58px;padding:5px}
+ aside button{touch-action:none;background:#223459;color:#fffce4;border-bottom:4px solid #0f1c42;height:100%;border-radius:5px;padding:0 clamp(5px,1.5vw,24px);min-width:42px;font-size:clamp(16px,3.4vw,25px)}
+ aside button:active{background:#2e5499}
+ aside [data-action=grab]{color:#ffda48}
+ main.surfing aside .street{display:none}
+ footer{height:37px;padding:0 7px;font-size:15px;gap:8px}
+ footer button{font-size:15px}
+}
+@media(max-width:460px){footer span{font-size:14px}footer{gap:6px}#expand{display:none}}
+</style>
+</head>
+<body>
+<main id="arcade">
+  <div id="screen">
+    <canvas width="640" height="360" aria-label="Tourist Season. Press Enter to choose a ride. Press H for instructions." tabindex="0"></canvas>
+    <div id="buttons"></div>
+    <div id="loading">LOADING NEWPORT…</div>
+  </div>
+  <aside aria-label="Touch controls">
+    <button data-action="left" aria-label="Steer left">&#9664;</button>
+    <button data-action="right" aria-label="Steer right">&#9654;</button>
+    <button class="street" data-action="brake">Brake</button>
+    <button class="street" data-action="cycle">Ammo</button>
+    <button class="street" data-action="grab">Swipe</button>
+    <button data-action="pause">Pause</button>
+  </aside>
+  <footer>
+    <span id="hint">NEWPORT, RI &nbsp; / &nbsp; SUMMER 1983</span>
+    <button id="pause" hidden>Pause</button>
+    <button id="mute" aria-label="Toggle sound">Sound on</button>
+    <button id="expand" aria-label="Toggle fullscreen">Fullscreen</button>
+  </footer>
+</main>
+<script defer src="engine.js"></script>
+<script defer src="streets.js"></script>
+<script defer src="surf.js"></script>
+<script defer src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tourist Season • Newport ’83 — Six design stills</title>
+<style>
+@font-face{font-family:Jersey;src:url(type/jersey-10-latin-400-normal.woff2)}
+@font-face{font-family:Press;src:url(type/press-start-2p-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;src:url(type/barlow-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Barlow;src:url(type/barlow-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Condensed;src:url(type/barlow-condensed-latin-900-italic.woff2);font-weight:900;font-style:italic}
+:root{color-scheme:light dark;--ink:#101c37;--milk:#fff7df;--sun:#ffda38;--red:#ff4b4b;--mint:#56f6d2;--edge:var(--border,light-dark(#ccc8bf,#45444d));--text:var(--foreground,light-dark(#162239,#fffcf3))}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:500 16px/1.4 Barlow, sans-serif}
+main{max-width:1410px;margin:auto}
+button{color:inherit;font:inherit;cursor:pointer;padding:0;background:none;border:0}
+button:focus-visible{outline:3px solid #009cf7;outline-offset:3px}
+.frame{isolation:isolate;position:relative;aspect-ratio:1672/941;overflow:hidden;border-radius:var(--radius,10px);background:#1064b3}
+.art,.hud{width:100%;position:absolute;inset:0;display:block}
+.hud{pointer-events:none;height:100%;color:var(--ink);fill:currentColor;stroke-linejoin:round;stroke-linecap:round}
+.clean .hud{display:none}
+.hud text{font:400 40px Jersey,sans-serif;paint-order:stroke fill}
+.hud .number{font-size:64px}
+.hud .tag{font-size:38px}
+.hud .location{font-size:52px}
+.hud .headline{font:400 72px Press;stroke-width:22;stroke:var(--ink);fill:var(--sun);filter:drop-shadow(0px 10px var(--ink))}
+.hud .choice{font-size:57px}
+.hud .label{font-size:46px}
+.hud .num{font-size:53px}
+.hud .sub{font-size:36px;letter-spacing:-1px}
+.hud .m{fill:var(--milk)}
+.hud .y{fill:var(--sun)}
+.hud .a{fill:var(--mint)}
+.hud .halo{filter:drop-shadow(0px 0px 12px #ffcb1d)}
+.defs{position:absolute;overflow:hidden;width:0;height:0}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(5px,1vw,14px);margin-top:12px}
+nav button{position:relative;text-align:left;font:italic 900 clamp(14px,2.3vw,26px)/1.2 Condensed;text-transform:uppercase;border-radius:5px}
+nav button img{display:block;aspect-ratio:2.7;width:100%;object-fit:cover;border-radius:5px;margin:0 0 5px;opacity:.72}
+nav button:hover img,nav button[aria-pressed=true] img{opacity:1}
+nav button[aria-pressed=true] img{outline:3px solid #f9911a;outline-offset:-3px}
+nav button[aria-pressed=true]:after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);border-top:8px solid #f9911a;border-left:8px solid transparent;border-right:8px solid transparent}
+nav button span{display:block;text-align:center}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.eyebrow{font-weight:900;letter-spacing:1.5px;font-size:clamp(12px,1.5vw,17px);text-transform:uppercase}
+#toggle{font-weight:900;font-size:clamp(12px,1.5vw,17px);display:flex;align-items:center;gap:8px;white-space:nowrap}
+#toggle b{display:inline-block;border-radius:14px;width:30px;height:18px;background:var(--edge);position:relative}
+#toggle b:after{content:"";display:block;position:absolute;left:3px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+#toggle[aria-pressed=true] b{background:#ffb629}
+#toggle[aria-pressed=true] b:after{left:auto;right:3px}
+h1{font:italic 900 clamp(26px,4.2vw,55px)/1.05 Condensed;text-transform:uppercase;margin:.12em 0 .25em;letter-spacing:.2px}
+p{margin:0;max-width:80ch;font-size:clamp(16px,1.7vw,22px);text-wrap:pretty}
+@media(max-width:510px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}nav button span{font-size:13px;letter-spacing:-.15px}nav button img{aspect-ratio:1.45}nav{margin-top:8px}header{margin-top:12px}.eyebrow{letter-spacing:.6px}}
+@media print{nav,header{display:none}.frame{border-radius:0}}
+</style>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="gold" x1="0" x2=".25" y1="0" y2="1">
+  <stop stop-color="#fff295"/><stop offset=".26" stop-color="#ffbf00"/><stop offset=".45" stop-color="#fff656"/><stop offset=".7" stop-color="#ff9700"/><stop offset="1" stop-color="#ffdf14"/>
+ </linearGradient>
+ <g id="shine" fill="#fffdf0" stroke="#ffb900" stroke-width="2">
+  <path d="M0-24Q3-3 18 0Q3 3 0 24Q-3 3-18 0Q-3-3 0-24Z"/>
+ </g>
+ <g id="goldring">
+  <circle r="84" fill="#fff9ac" opacity=".17"/>
+  <circle r="88" fill="none" stroke="#9d460c" stroke-width="21" cy="3"/>
+  <circle r="88" fill="none" stroke="#fff6ab" stroke-width="20"/>
+  <circle r="88" fill="none" stroke="url(#gold)" stroke-width="15"/>
+  <path d="M-82-33Q-66-77-22-86M18 86Q56 80 76 47" stroke="white" fill="none" stroke-width="5"/>
+  <use href="#shine" x="-68" y="-60"/><use href="#shine" x="78" y="45"/><use href="#shine" transform="translate(88 -61) scale(.6)"/>
+ </g>
+ <g id="paper"><svg x="-57.5" y="-57.5" width="115" height="115" overflow="hidden" viewBox="0 0 443.5 443.5"><image href="../assets/game/items.png" width="1774" height="887"/></svg></g>
+ <g id="cake"><svg x="-48" y="-48" width="96" height="96" overflow="hidden" viewBox="443.5 0 443.5 443.5"><image href="../assets/game/items.png" width="1774" height="887"/></svg></g>
+ <g id="lobster"><svg x="-54" y="-54" width="108" height="108" overflow="hidden" viewBox="887 0 443.5 443.5"><image href="../assets/game/items.png" width="1774" height="887"/></svg></g>
+ <g id="shake"><svg x="-82.5" y="-82.5" width="165" height="165" overflow="hidden" viewBox="1330.5 0 443.5 443.5"><image href="../assets/game/items.png" width="1774" height="887"/></svg></g>
+ <g id="coffee"><svg x="-72.5" y="-72.5" width="145" height="145" overflow="hidden" viewBox="0 443.5 443.5 443.5"><image href="../assets/game/items.png" width="1774" height="887"/></svg></g>
+ <g id="sub"><svg x="-82.5" y="-82.5" width="165" height="165" overflow="hidden" viewBox="443.5 443.5 443.5 443.5"><image href="../assets/game/items.png" width="1774" height="887"/></svg></g>
+ <g id="target" fill="none" stroke="currentColor" stroke-width="9">
+  <path id="ticks" d="M0-28V-14M0 14V28M-28 0H-14M14 0H28"/>
+  <use href="#ticks" stroke="white" stroke-width="4"/>
+  <circle r="5" stroke-width="4" fill="#ffda38"/>
+ </g>
+</defs>
+</svg>
+<main>
+  <section class="frame" aria-label="Selected concept art">
+    <img class="art" src="pixel/thames-shake.png" alt="">
+    <svg xmlns="http://www.w3.org/2000/svg" class="hud" viewBox="0 0 1600 900" aria-hidden="true"></svg>
+  </section>
+  <nav aria-label="Design mockups"></nav>
+  <header>
+    <span class="eyebrow">Tourist Season &nbsp;/&nbsp; Newport ’83 &nbsp; · &nbsp; <span id="count"></span></span>
+    <button type="button" aria-pressed="true" id="toggle"><b></b>Game UI</button>
+  </header>
+  <section aria-live="polite" aria-atomic="true"><h1></h1><p></p></section>
+</main>
+<script>
+(function init() {
+const $ = q => document.querySelector(q);
+const scenes = [
+  {
+    id:'thames-shake', label:'Thames St.', name:'Shake, rattle & roll',
+    alt:'A laughing local rolls past a startled tourist and his giant map. From the yellow Puch, you have a strawberry Awful Awful lined up.',
+    body:'“Excuse me, is this Tems Street?” That’s your cue. Catch the popped collar with a strawberry Awful Awful for 100 points. Hit the skater and you lose 200.',
+    place:'THAMES ST.', ride:'PUCH MAXI', score:'004250', time:'1:42', ammo:[8,3,1,2], active:3
+  },{
+    id:'awful-hit', label:'The splat', name:'It’s a drink!',
+    alt:'A strawberry shake splatters the yellow sweater. The skater cracks up. The lobster in your throwing hand looks worried.',
+    body:'One hundred points, one less shake, and a lobster that’s figured out what happens next.',
+    place:'THAMES ST.', ride:'PUCH MAXI', score:'004350', time:'1:41', ammo:[8,3,1,1], active:2
+  },{
+    id:'bowens-wharf', label:'The heist', name:'Grand theft lobster',
+    alt:'On a skateboard at Bowen’s Wharf, the player holds a rolled newspaper and reaches for a tourist’s tray. A gull lunges for a clam cake.',
+    body:'Keep the Daily News in your throwing hand. With the other, swipe three clam cakes and a lobster from the tourist’s tray. The gull gets first pick.',
+    place:'BOWEN’S WHARF', ride:'SKATEBOARD', score:'004350', time:'1:18', ammo:[6,0,0,1], active:0
+  },{
+    id:'first-beach', label:'Ring run', name:'The fourth one’s free',
+    alt:'Looking over the handlebars of the red Yamaha Chappy along the beach road. Three gold rings hold coffee, an Awful Awful and a chouriço sandwich.',
+    body:'Ride through a gold ring for 250 points. Dunkin’ Donuts gives you speed. Chouriço doubles the next ring. Each Awful Awful loads a shake, and three earn you a fourth to throw. Pull over at First Beach to surf.',
+    place:'FIRST BEACH', ride:'YAMAHA CHAPPY', score:'005100', time:'0:46', ammo:[4,3,1,2], active:1
+  },{
+    id:'second-beach', label:'Surf break', name:'That gull again.',
+    alt:'A first-person ride along a curling turquoise wave in orange light at Surfer’s End. The gull still has the clam cake.',
+    body:'Try a short ride at Easton’s (First Beach), or link turns at Surfer’s End on Sachuest (Second Beach). Keep the marker in the green to hold your streak. That gull’s been eating the same clam cake since Bowen’s Wharf.',
+    place:'SECOND BEACH', ride:'SURFER’S END', score:'006350'
+  },{
+    id:'ride-select', label:'The rides', name:'Pick your ride',
+    alt:'A lobster-print skateboard, a yellow Puch Maxi, and a red Yamaha Chappy on a pier in front of the Newport Bridge.',
+    body:'Take the skateboard between café tables, open up the Puch Maxi on Memorial Boulevard, or whip the Yamaha Chappy around the wharves. All three carry the same four throws.'
+  }
+];
+const icon = (id,x,y,s=1) => `<use href="#${id}" transform="translate(${x} ${y}) scale(${s})"/>`;
+const words = (x,y,content,classes='',anchor='start') => `<text x="${x}" y="${y}" class="${classes}" text-anchor="${anchor}">${content}</text>`;
+function box(x,y,w,h,fill='var(--ink)',p=6){
+  return `<path transform="translate(${x} ${y})" fill="${fill}" d="M${p} 0H${w-p}V${p}H${w}V${h-p}H${w-p}V${h}H${p}V${h-p}H0V${p}H${p}Z"/>`;
+}
+function timer(s){
+  return box(1376,26,192,78)+
+    `<g transform="translate(1420 64)" fill="#ffda38"><path d="M-10-32H10V-26H4V-22H14V-16H20V-10H24V12H19V18H12V23H-12V18H-19V12H-24V-10H-20V-16H-14V-22H-4V-26H-10Z"/>
+    <path fill="currentColor" d="M-3-15H3V-3H13V3H-3Z"/></g>`+
+    words(1500,85,s,'number m','middle');
+}
+function score(s,x=32,y=26) {
+  return box(x,y,272,78)+words(x+16,y+49,'1P','tag a')+words(x+252,y+59,s,'number y','end');
+}
+function locationPlate(s) {
+  const w=s.place.length>12 ? 384:332;
+  return box(32,748,w,120)+box(44,762,12,92,'#55efd4',0)+
+    words(72,804,s.place,'location m')+words(72,847,s.ride,'tag a');
+}
+function inventory(s) {
+  const items=['paper','cake','lobster','shake'];
+  const labels=['DAILY NEWS','CLAM CAKE','LOBSTER','AWFUL AWFUL'];
+  const cells = items.map((item,i)=>{
+    const x=1060+i*128, on=i===s.active;
+    return box(x,766,122,102)+box(x+6,772,110,90,on?'#ffdb3c':'#283765',4)+
+      icon(item,x+44,817,[.61,.76,.67,.43][i])+
+      words(x+96,835,s.ammo[i],on?'num':'num m','middle');
+  }).join('');
+  return cells+box(1316,714,250,55)+words(1441,753,labels[s.active],'tag y','middle');
+}
+function person(x,y,label,good) {
+  const color=good?'#ffdc35':'#58ffdc', w=good?268:228;
+  return `<g transform="translate(${x} ${y})">${box(-w/2,0,w,60)}${box(-w/2+5,5,w-10,50,color,4)}
+    <path d="M-24 56H24V66H16V74H8V82H-8V74H-16V66H-24Z"/>
+    <path fill="${color}" d="M-12 54H12V62H6V68H-6V62H-12Z"/>
+    ${words(0,44,label,'label','middle')}</g>`;
+}
+function heist(){
+  return `<g transform="translate(800 674)">
+  ${box(-285,-41,570,86)}${box(-269,-26,57,54,'var(--sun)')}${words(-241,17,'E','label','middle')}
+  ${words(-190,16,'SWIPE','label m')}${icon('cake',-18,0,.75)}${words(22,16,'+3','label y')}
+  ${icon('lobster',132,0,.7)}${words(180,16,'+1','label y')}
+  </g>`;
+}
+function collectibles() {
+  const ring=(id,x,y,size)=>`<g transform="translate(${x} ${y}) scale(${size})">
+    <ellipse cy="140" rx="77" ry="13" fill="#251951" opacity=".47"/>
+    <g class="halo">${icon('goldring',0,0)}</g>${icon(id,0,0,id === 'sub' ? .76 : .9)}</g>`;
+  return ring('sub',934,333,.68)+ring('coffee',537,452,1.05)+ring('shake',782,486,1.22)+
+    box(600,26,400,78)+icon('shake',639,67,.36)+words(680,79,'2/3','num m')+words(785,77,'4TH FREE','tag y');
+}
+function surfing(s) {
+  return score(s.score,1296)+locationPlate(s)+
+    box(1036,764,532,104)+words(1056,805,'BALANCE','tag m')+
+    words(1545,805,'3x CUTBACK','tag y','end')+
+    `<g transform="translate(1056 820)"><path fill="#ff6255" d="M0 0H492V24H0Z"/>
+      <path fill="#ffda38" d="M92 0H400V24H92Z"/><path fill="#51f7bc" d="M165 0H327V24H165Z"/>
+      <path fill="white" stroke="currentColor" stroke-width="5" d="M252-10H274V34H252Z"/></g>`;
+}
+function rides(){
+  const items=[['SKATEBOARD','SLIP THROUGH'],['PUCH MAXI','TOP SPEED'],['YAMAHA CHAPPY','TIGHT TURNS']];
+  return words(800,132,'PICK YOUR RIDE','headline','middle')+
+    items.map(([name,detail],i)=>{
+      const x=[250,760,1320][i], picked=i===1;
+      return box(x-223,736,446,136)+box(x-215,744,430,120,picked?'#ffda38':'#20335a')+
+       words(x,800,name,picked?'choice':'choice m','middle')+
+       words(x,844,detail,picked?'tag':'tag a','middle')+
+       (picked ? `<g transform="translate(${x} 202)">${box(-55,-23,110,60)}
+       ${words(0,22,'1P','label y','middle')}
+       <path d="M-40 34H40V50H26V63H13V76H-13V63H-26V50H-40Z"/><path fill="#ffda38" d="M-23 35H23V45H11V55H-11V45H-23Z"/></g>`:'');
+    }).join('');
+}
+function overlay(s) {
+  if(s.id==='ride-select') return rides();
+  if(s.id==='second-beach') return surfing(s);
+  let action='';
+  if (s.id==='thames-shake') action=person(383,150,'LOCAL -200',false)+person(887,19,'TOURIST +100',true)+icon('target',800,450);
+  if (s.id==='awful-hit') action=box(574,19,452,75)+words(800,70,'AWFUL GOOD!  +100','choice y','middle');
+  if (s.id==='bowens-wharf') action=heist()+icon('target',800,450);
+  if (s.id==='first-beach') action=collectibles();
+  return score(s.score)+timer(s.time)+locationPlate(s)+inventory(s)+action;
+}
+const frame=$('.frame'), art=$('.art'), ui=$('.hud'), navigation=$('nav'), toggle=$('#toggle');
+let current=0;
+const controls = scenes.map((s,i)=>{
+  const button=document.createElement('button');
+  button.type='button';
+  button.innerHTML=`<img src="pixel/${s.id}.png" alt=""><span>${s.label}</span>`;
+  button.addEventListener('click',()=>show(i));
+  navigation.append(button);
+  return button;
+});
+function show(i) {
+  current=(i+scenes.length)%scenes.length;
+  const s=scenes[current];
+  art.src=`pixel/${s.id}.png`;
+  art.alt=s.alt;
+  ui.innerHTML=overlay(s);
+  $('#count').textContent=`0${current+1} / 06`;
+  $('h1').textContent=s.name;
+  $('p').textContent=s.body;
+  controls.forEach((b,j)=>b.setAttribute('aria-pressed',j===current));
+}
+toggle.addEventListener('click',()=>{
+  toggle.setAttribute('aria-pressed',!frame.classList.toggle('clean'));
+});
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.metaKey||e.ctrlKey) return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+    e.preventDefault();
+    show(current+(e.key==='ArrowRight'?1:-1));
+    if(navigation.contains(document.activeElement)) controls[current].focus();
+  }
+});
+show(0);
+})();
+</script>
+</body>
+</html>
